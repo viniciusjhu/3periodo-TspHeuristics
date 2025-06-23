@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.pl": "prolog",
+        "stdio.h": "c",
+        "time.h": "c",
+        "string.h": "c",
+        "algoritmo_evolutivo.h": "c",
+        "hill_climbing.h": "c",
+        "math.h": "c"
+    }
+}
