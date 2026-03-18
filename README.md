@@ -4,7 +4,7 @@ Olá! 👋 Este projeto foi desenvolvido durante o 3º período para a disciplin
 
 O objetivo do Trabalho Prático 4 foi implementar algoritmos de heurísticas para resolver o Problema do Caixeiro Viajante (PCV), especificamente utilizando Busca Local (Hill Climbing) e Algoritmo Evolutivo, realizando comparações com instâncias do TSPLIB.
 
-## Tecnologias
+## Tecnologia
 - C
 
 ## Créditos
